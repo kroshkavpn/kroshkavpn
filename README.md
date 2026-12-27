@@ -1,16 +1,15 @@
-## Hi there 👋
+# Крошка VPN
 
-<!--
-**kroshkavpn/kroshkavpn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+VPN для Android, который включается одной кнопкой. Первые 3 дня бесплатно, без регистрации.
 
-Here are some ideas to get you started:
+- 📱 Приложение: [скачать последнюю версию](https://github.com/kroshkavpn/kroshka-vpn-app/releases/latest)
+- 🤖 Подписка и оплата: [@kroshkavpn_bot](https://t.me/kroshkavpn_bot)
+- 💬 Поддержка: [@kroshkavpn_support_bot](https://t.me/kroshkavpn_support_bot)
+- 📣 Новости: [@kroshkavpn](https://t.me/kroshkavpn)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Безопасность
+
+- Скачивайте приложение только из этого аккаунта.
+- Оплачивайте подписку только через @kroshkavpn_bot.
+- Мы не просим пароли, коды из SMS и seed-фразы.
+- Контрольная сумма SHA-256 каждого APK указана в описании релиза.
