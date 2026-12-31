@@ -3,7 +3,7 @@
 VPN для Android, который включается одной кнопкой. Первые 3 дня бесплатно, без регистрации.
 
 - 📱 Приложение: [скачать последнюю версию](https://github.com/kroshkavpn/kroshka-vpn-app/releases/latest)
-- 🤖 Подписка и оплата: [@kroshkavpn_bot](https://t.me/kroshkavpn_bot)
+- 🤖 Подписка и оплата: [@kroshkavpn_bot](https://t.me/kroshkavpn_bot?start=github)
 - 💬 Поддержка: [@kroshkavpn_support_bot](https://t.me/kroshkavpn_support_bot)
 - 📣 Новости: [@kroshkavpn](https://t.me/kroshkavpn)
 
